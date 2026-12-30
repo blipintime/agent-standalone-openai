@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
